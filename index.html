@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Av3lure1337 — портфолио разработчика. Принимаю любые заказы: веб-разработка, дизайн, автоматизация и многое другое.">
+    <meta name="keywords" content="Av3lure1337, портфолио, разработчик, веб-разработка, заказы">
+    <meta name="author" content="Av3lure1337">
+    <title>Av3lure1337 — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Terminal Matrix Rain Background -->
+    <canvas id="matrix-rain"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">Av3lure</span>
+                <span class="logo-cursor">_</span>
+                <span class="logo-bracket">]</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active" data-section="hero">~/home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">~/about</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">~/skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">~/projects</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">~/experience</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">~/contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-terminal-line">
+                    <span class="terminal-prompt">av3lure@kali</span>:<span class="terminal-path">~</span>$ <span class="typed-text" id="typed-text"></span><span class="typed-cursor">▊</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-greeting">Привет, я</span>
+                    <span class="hero-name glitch" data-text="Av3lure1337">Av3lure1337</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="subtitle-bracket">&lt;</span>
+                    Принимаю любые заказы
+                    <span class="subtitle-bracket">/&gt;</span>
+                </p>
+                <p class="hero-description">
+                    Разработка, автоматизация, безопасность — решаю задачи любой сложности.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span class="btn-icon">→</span> Мои проекты
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span class="btn-icon">@</span> Связаться
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <div class="avatar-glow"></div>
+                    <img src="avatar.jpg" alt="Av3lure1337" class="avatar-img">
+                    <div class="avatar-ring"></div>
+                </div>
+                <div class="hero-shell-block">
+                    <div class="shell-header">
+                        <span class="shell-dot red"></span>
+                        <span class="shell-dot yellow"></span>
+                        <span class="shell-dot green"></span>
+                        <span class="shell-title">bash — 80x24</span>
+                    </div>
+                    <pre class="shell-code"><code><span class="sh-prompt">$</span> whoami
+<span class="sh-output">av3lure1337</span>
+<span class="sh-prompt">$</span> cat /etc/skills.conf
+<span class="sh-output">[core]
+    languages = С++, C#, Other
+    os = Linux (Arch) - Windows
+    status = ready_for_orders</span>
+<span class="sh-prompt">$</span> <span class="sh-cursor">_</span></code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="about"&gt;</span>
+                <h2 class="section-title">Обо мне</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-terminal">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="shell-dot red"></span>
+                            <span class="shell-dot yellow"></span>
+                            <span class="shell-dot green"></span>
+                            <span class="terminal-title">about.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="sh-prompt">$</span> cat ~/about.md</p>
+                            <br>
+                            <p class="terminal-output">Я - разработчик, который не ограничивается одной сферой.</p>
+                            <br>
+                            <p class="terminal-output">Принимаю заказы любой сложности:</p>
+                            <p class="terminal-output">  - Веб-сайты и веб-приложения</p>
+                            <p class="terminal-output">  - Telegram-боты и автоматизация</p>
+                            <p class="terminal-output">  - Парсеры и скрипты</p>
+                            <p class="terminal-output">  - Настройка серверов и DevOps</p>
+                            <p class="terminal-output">  - Консультации по безопасности</p>
+                            <br>
+                            <p><span class="sh-prompt">$</span> echo $STATUS</p>
+                            <p class="terminal-output highlight">Готов к новым проектам ✓</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card" data-count="50">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Публичных проектов</div>
+                        <div class="stat-icon">📁</div>
+                    </div>
+                    <div class="stat-card" data-count="30">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Клиентов</div>
+                        <div class="stat-icon">👥</div>
+                    </div>
+                    <div class="stat-card" data-count="3">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Года опыта</div>
+                        <div class="stat-icon">⏱</div>
+                    </div>
+                    <div class="stat-card" data-count="99">
+                        <div class="stat-number">80%</div>
+                        <div class="stat-label">% Uptime</div>
+                        <div class="stat-icon">⚡</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="skills"&gt;</span>
+                <h2 class="section-title">Навыки</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" style="animation-delay: 0s">
+                    <div class="skill-icon">⟨/⟩</div>
+                    <div class="skill-info">
+                        <span class="skill-name">PHP</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.1s">
+                    <div class="skill-icon">JS</div>
+                    <div class="skill-info">
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.2s">
+                    <div class="skill-icon">🐍</div>
+                    <div class="skill-info">
+                        <span class="skill-name">Python</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.3s">
+                    <div class="skill-icon">#</div>
+                    <div class="skill-info">
+                        <span class="skill-name">HTML/CSS</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.4s">
+                    <div class="skill-icon">C++</div>
+                    <div class="skill-info">
+                        <span class="skill-name">C++</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.5s">
+                    <div class="skill-icon">C#</div>
+                    <div class="skill-info">
+                        <span class="skill-name">C#</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.6s">
+                    <div class="skill-icon">C</div>
+                    <div class="skill-info">
+                        <span class="skill-name">C</span>
+                    </div>
+                </div>
+                <div class="skill-card" style="animation-delay: 0.7s">
+                    <div class="skill-icon">Go</div>
+                    <div class="skill-info">
+                        <span class="skill-name">Golang</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="projects"&gt;</span>
+                <h2 class="section-title">Проекты</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" style="animation-delay: 0s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/RendyEasyCode-deobfuscator" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Rendy-Deobf</h3>
+                    <p class="project-desc">Деобфускатор популярного обфускатора .py файлов - rendy</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">cmd</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./rendydeobf --run
+                    </div>
+                </div>
+                <div class="project-card" style="animation-delay: 0.1s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/Eclipse-Protector" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Eclipse-Protector</h3>
+                    <p class="project-desc">Протектор нативных .exe файлов с возможностью выбирать нужные вам функции</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                        <span class="project-tag">Native</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./Eclipse --run
+                    </div>
+                </div>
+                <div class="project-card" style="animation-delay: 0.2s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/Av3lure1337-Eclipse-Protector-2.0-RECODE" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Eclipse-Protector V2 Recode</h3>
+                    <p class="project-desc">Полностью переписанный протектор Eclipse</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C#</span>
+                        <span class="project-tag">.Net</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./EclipseRecode --run
+                    </div>
+                </div>
+                <div class="project-card" style="animation-delay: 0.3s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/Custom-2D-RENDER----python" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Custom 2D Render</h3>
+                    <p class="project-desc">Простой 2d рендер</p>
+                    <div class="project-tags">
+                        <span class="project-tag">python</span>
+                        <span class="project-tag">ui</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./2D --run
+                    </div>
+                </div>
+                <div class="project-card" style="animation-delay: 0.4s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/Jump.Hook-C-3D-Game-render" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Jump.Hook</h3>
+                    <p class="project-desc">3D Game Render на C#, Простой но удобный в использовании</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C#</span>
+                        <span class="project-tag">.Net</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./JumpHook --run
+                    </div>
+                </div>
+                <div class="project-card" style="animation-delay: 0.5s">
+                    <div class="project-header">
+                        <div class="project-folder">📂</div>
+                        <div class="project-links">
+                            <a href="https://github.com/Av3lure1337/TuterInjector" class="project-link" aria-label="View project" target="_blank" rel="noopener noreferrer">↗</a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Tuter Injector</h3>
+                    <p class="project-desc">Простой но прикольный LoadLibrary инжектор</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C++</span>
+                        <span class="project-tag">Native</span>
+                        <span class="project-tag">win</span>
+                    </div>
+                    <div class="project-terminal-line">
+                        <span class="sh-prompt">$</span> ./Tuter --run
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="experience"&gt;</span>
+                <h2 class="section-title">Опыт работы</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" style="animation-delay: 0s">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2026 - настоящее время</div>
+                        <h3 class="timeline-role">Разработчик</h3>
+                        <div class="timeline-company">Чит-дев</div>
+                        <p class="timeline-desc">Принимаю заказы любой сложности: от лендингов до полноценных веб-приложений и автоматизации процессов</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation-delay: 0.2s">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2025</div>
+                        <h3 class="timeline-role">C#</h3>
+                        <div class="timeline-company">Различные проекты</div>
+                        <p class="timeline-desc">Разработка серверной логики, API, работа с ui и интеграция сторонних сервисов</p>
+                    </div>
+                </div>
+                <div class="timeline-item" style="animation-delay: 0.4s">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-period">2024</div>
+                        <h3 class="timeline-role">Python</h3>
+                        <div class="timeline-company">Начало карьеры</div>
+                        <p class="timeline-desc">Изучение технологий, создание первых проектов, освоение py и сетевых технологий</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;section id="contact"&gt;</span>
+                <h2 class="section-title">Контакты</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-terminal">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="shell-dot red"></span>
+                            <span class="shell-dot yellow"></span>
+                            <span class="shell-dot green"></span>
+                            <span class="terminal-title">contact.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="sh-prompt">$</span> cat ~/contacts.json</p>
+                            <br>
+                            <pre class="contact-json">{
+  <span class="json-key">"telegram"</span>: <span class="json-value">"@avelure1337"</span>,
+  <span class="json-key">"email"</span>: <span class="json-value">"lfudusu6@gmail.com"</span>,
+  <span class="json-key">"github"</span>: <span class="json-value">"github.com/av3lure1337"</span>,
+  <span class="json-key">"status"</span>: <span class="json-value">"open_for_orders"</span>,
+  <span class="json-key">"response_time"</span>: <span class="json-value">"&lt; 1 hour"</span>
+}</pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cards">
+                    <a href="https://t.me/av3lure1337" target="_blank" rel="noopener" class="contact-card" id="contact-telegram">
+                        <div class="contact-card-icon">✈</div>
+                        <div class="contact-card-label">Telegram</div>
+                        <div class="contact-card-value">@avelure1337</div>
+                        <div class="contact-card-action">Написать →</div>
+                    </a>
+                    <a href="mailto:av3lure1337@proton.me" class="contact-card" id="contact-email">
+                        <div class="contact-card-icon">✉</div>
+                        <div class="contact-card-label">Email</div>
+                        <div class="contact-card-value">lfudusu6@gmail.com</div>
+                        <div class="contact-card-action">Отправить →</div>
+                    </a>
+                    <a href="https://github.com/av3lure1337" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+                        <div class="contact-card-icon">⌘</div>
+                        <div class="contact-card-label">GitHub</div>
+                        <div class="contact-card-value">av3lure1337</div>
+                        <div class="contact-card-action">Профиль →</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-terminal">
+                    <span class="terminal-prompt">av3lure@portfolio</span>:<span class="terminal-path">~</span>$ echo "© 2025 Av3lure1337. All rights reserved."
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/av3lure1337" target="_blank" rel="noopener" class="footer-link">GitHub</a>
+                    <a href="https://t.me/av3lure1337" target="_blank" rel="noopener" class="footer-link">Telegram</a>
+                    <a href="mailto:av3lure1337@proton.me" class="footer-link">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
