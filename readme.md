@@ -40,14 +40,6 @@ languages: [C++, C, C#, Python]
 
 ---
 
-## 💡 About me
-
-- 🔭 Currently working on **systems programming** and **low-level optimization**
-- 🌱 Exploring **performance engineering** and **reverse engineering**
-- 💬 Ask me about **C++, C, C#, Python**
-- ⚡ Fun fact: *I enjoy writing code that runs close to the metal*
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=av3lure1337&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
