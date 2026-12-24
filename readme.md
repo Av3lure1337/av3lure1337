@@ -2,8 +2,8 @@
 
 ```yaml
 name: Avelure
-handle: avelure1337
-focus: Low-level programming & systems development
+handle: av3lure1337
+focus: reverse engineering
 languages: [C++, C, C#, Python]
 ```
 
@@ -30,12 +30,12 @@ languages: [C++, C, C#, Python]
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=avelure1337&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avelure1337&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=av3lure1337&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=av3lure1337&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=avelure1337&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=av3lure1337&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -50,7 +50,7 @@ languages: [C++, C, C#, Python]
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=avelure1337&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=av3lure1337&style=for-the-badge&color=0e75b6" alt="Profile Views"/>
 </p>
 
-<p align="center"><i>⭐ From <a href="https://github.com/avelure1337">avelure1337</a> with ❤️</i></p>
+<p align="center"><i>⭐ From <a href="https://github.com/av3lure1337">av3lure1337</a> with ❤️</i></p>
